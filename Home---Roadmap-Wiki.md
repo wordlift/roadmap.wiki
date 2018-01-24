@@ -6,4 +6,4 @@ The scope of this document is to document the new features in terms of user stor
 Here is the table of content: 
 
 - WooCoommerce integration
-- WordLift new UX for Gutenberg
+- [WordLift new UX for Gutenberg](https://github.com/wordlift/roadmap/wiki/WordLift-New-UX-for-Gutenberg)
