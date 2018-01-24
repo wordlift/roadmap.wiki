@@ -1,1 +1,1 @@
-Developed with ♥ by WordLift | _The Artificial Intelligence you need to grow your audience_ | [wordlift.io](https://wordlift.io)
+Developed with ♥ by [WordLift](https://wordlift.io) | _The Artificial Intelligence you need to grow your audience_ |  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).
